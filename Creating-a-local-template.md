@@ -1,4 +1,3 @@
-# Creating a local template
 With this cookbook, you can include an `application.conf.erb` template file within the distribution artifact to 
 configure environment specific variables like application secret.  
  
